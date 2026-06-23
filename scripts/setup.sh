@@ -16,7 +16,7 @@ cd "$ROOT"
 
 # Pinned drift-ffi-sys version (update manually when bumping drift-rs)
 FFI_VERSION="v2.156.3"
-FFI_REPO="drift-labs/drift-ffi-sys"
+FFI_REPO="velocity-exchange/drift-ffi-sys"
 
 # ---------- helpers --------------------------------------------------------
 

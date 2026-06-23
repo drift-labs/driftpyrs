@@ -4,9 +4,9 @@
 > This is an experimental project to create Python bindings for the drift-rs crate.
 > It is not yet ready for production use.
 
-The idea here is to create python bindings for the [drift-rs crate](https://github.com/drift-labs/drift-rs) using [pyo3](https://github.com/PyO3/pyo3) in python and slowly replace
-most of [driftpy](https://github.com/drift-labs/driftpy)'s internals with the rust sdk, giving us a sort of a single source of truth for
-the drift sdk, since the [drift-rs crate](https://github.com/drift-labs/drift-rs) uses the contract code thru [drift-ffi-sys](https://github.com/drift-labs/drift-ffi-sys).
+The idea here is to create python bindings for the [drift-rs crate](https://github.com/velocity-exchange/drift-rs) using [pyo3](https://github.com/PyO3/pyo3) in python and slowly replace
+most of [driftpy](https://github.com/velocity-exchange/driftpy)'s internals with the rust sdk, giving us a sort of a single source of truth for
+the drift sdk, since the [drift-rs crate](https://github.com/velocity-exchange/drift-rs) uses the contract code thru [drift-ffi-sys](https://github.com/velocity-exchange/drift-ffi-sys).
 
 ## Development
 
@@ -52,7 +52,7 @@ arch -x86_64 zsh
 /usr/local/bin/brew install openssl@3 pkg-config
 
 # Build drift-ffi-sys (produces libdrift_ffi_sys.dylib)
-git clone https://github.com/drift-labs/drift-ffi-sys /tmp/drift-ffi-sys
+git clone https://github.com/velocity-exchange/drift-ffi-sys /tmp/drift-ffi-sys
 cd /tmp/drift-ffi-sys
 cargo build --release
 

@@ -26,7 +26,7 @@ jobs:
         run: |
           mkdir -p ${{ github.workspace }}/ffi-lib
           curl -sL -o ${{ github.workspace }}/ffi-lib/libdrift_ffi_sys.so \
-            https://github.com/drift-labs/drift-ffi-sys/releases/download/${{ env.FFI_VERSION }}/libdrift_ffi_sys.so
+            https://github.com/velocity-exchange/drift-ffi-sys/releases/download/${{ env.FFI_VERSION }}/libdrift_ffi_sys.so
 
       - name: Build wheels
         uses: PyO3/maturin-action@e83996d129638aa358a18fbd1dfb82f0b0fb5d3b # v1
@@ -79,7 +79,7 @@ jobs:
       - name: Download libdrift_ffi_sys
         run: |
           curl -sL -o /tmp/libdrift_ffi_sys.dylib \
-            https://github.com/drift-labs/drift-ffi-sys/releases/download/${{ env.FFI_VERSION }}/libdrift_ffi_sys.dylib
+            https://github.com/velocity-exchange/drift-ffi-sys/releases/download/${{ env.FFI_VERSION }}/libdrift_ffi_sys.dylib
           sudo mkdir -p /usr/local/lib
           sudo mv /tmp/libdrift_ffi_sys.dylib /usr/local/lib/
 
